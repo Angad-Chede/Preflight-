@@ -1,4 +1,4 @@
-iiif# PREFLIGHT
+# PREFLIGHT
 
 > **AI Agent Rehearsal & Dry-Run Engine**  
 > *Intercepts AI agent tool calls, executes them on an in-memory shadow SQLite database, generates reviewable row-level diffs, scores financial & data risk, and guarantees zero real writes before human approval — with hash-proven cryptographic rollback.*
