@@ -132,4 +132,4 @@ npm run build
 | `/api/health` | `GET` | `{ status, timestamp, mode, model }` | Health check & active environment status |
 | `/api/db/hash` | `GET` | `{ hash }` | Live canonical SHA-256 database hash for "0 real writes" badge |
 | `/api/reset` | `POST` | `{ ok: true, hash, customerCount, orderCount }` | Resets SQLite base DB to canonical seed hash |
-| `/api/runs` | `POST` | `{ task, scenario, mode? }` -> `{ runId }` | Initializes 
+| `/api/runs` | `POST` | `{ task, scenari
