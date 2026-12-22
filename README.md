@@ -131,4 +131,3 @@ npm run build
 | :--- | :---: | :--- | :--- |
 | `/api/health` | `GET` | `{ status, timestamp, mode, model }` | Health check & active environment status |
 | `/api/db/hash` | `GET` | `{ hash }` | Live canonical SHA-256 database hash for "0 real writes" badge |
-| `/api/reset` | `POST` |  
