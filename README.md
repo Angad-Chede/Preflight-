@@ -130,4 +130,4 @@ npm run build
 | Endpoint | Method | Payload / Response | Description |
 | :--- | :---: | :--- | :--- |
 | `/api/health` | `GET` | `{ status, timestamp, mode, model }` | Health check & active environment status |
-| `/api/db/hash` | `GET` | `{ hash }` | Live canonical SHA-256
+| `/api/db/hash` | `GET` | `{ hash }` 
